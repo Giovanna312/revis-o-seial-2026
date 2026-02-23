@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    position: relative;
+}
+
+/* imagem desfocada */
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("https://i.pinimg.com/736x/65/9b/c8/659bc8d2ce2975a7c94207e81f21f6e4.jpg") no-repeat center center/cover;
+    filter: blur(6px);
+    z-index: -1;
+}
+
+/* título */
+h1 {
+    color: hotpink;
+}
+
+/* input */
+input {
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid pink;
+    outline: none;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* botão */
+button {
+    margin-top: 10px;
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: none;
+    background: hotpink;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
